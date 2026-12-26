@@ -2,6 +2,9 @@
 
 A Spring Boot REST API for managing users and tracking their checked-in baggage (1:N relationship) with PostgreSQL persistence, multi-criteria filtering, pagination, validation, centralized error handling, Swagger UI documentation, and automated unit tests.
 
+Problem requirement asked in mail : https://drive.google.com/file/d/1GGJ_BK6wjyqWp5mKOa61-I1ZDW64aWaG/view?usp=drive_link     
+Problem Statement to demonstrate the requirement : https://drive.google.com/file/d/1JGNuObngnVll6rW5-O_4NehbOZzkIoE9/view?usp=drive_link
+
 ## Tech Stack
 - **Java** 21+ (compiled on JDK 23)
 - **Spring Boot** 4.2.1 (`spring-boot-starter-webmvc`, `data-jpa`, `validation`)
