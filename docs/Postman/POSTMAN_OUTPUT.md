@@ -4,8 +4,6 @@
 - **Database:** PostgreSQL (`Baggage_db`)
 - **Tool:** Postman (header `Content-Type: application/json` for `POST`/`PATCH` requests)
 
-> *(Replace the sample `userId` / `claimId` values below with the actual IDs returned during your Postman run.)*
-
 ---
 
 ## 1. Register a User
@@ -27,7 +25,9 @@
     "email": "nirmalendu.sarma@gmail.com"
   }
   ```
-- **Screenshot:** [screenshots/01_register_user.png]
+
+<img width="1000" height="700" alt="01_register_user png" src="https://github.com/user-attachments/assets/5e2f97a1-5ff8-47ac-9e92-7981aae3a2f7" />
+
 
 ---
 
@@ -49,7 +49,9 @@
     "userId": "USR-12345678"
   }
   ```
-- **Screenshot:** [screenshots/02_checkin_baggage.png]
+
+<img width="1000" height="700" alt="02_checkin_baggage png" src="https://github.com/user-attachments/assets/3146990d-566a-44ec-9cee-fab1ebce244c" />
+
 
 ---
 
@@ -88,7 +90,9 @@
     "number": 0
   }
   ```
-- **Screenshot:** [screenshots/03_filter_baggage.png]
+
+<img width="1000" height="700" alt="03_filter_baggage png" src="https://github.com/user-attachments/assets/ef83bfde-a4b0-4eab-a60e-65d5d0c67165" />
+
 
 ---
 
@@ -109,7 +113,9 @@
     "userId": "USR-12345678"
   }
   ```
-- **Screenshot:** [screenshots/04_update_status.png]
+
+<img width="1000" height="700" alt="04_update_status png" src="https://github.com/user-attachments/assets/1b9d6710-b175-4fe0-be88-4c216a80d7ff" />
+
 
 ---
 
@@ -141,14 +147,18 @@
     "IN_TRANSIT": 1
   }
   ```
-- **Screenshot:** [screenshots/05_status_summary.png]
+
+<img width="1000" height="700" alt="05_status_summary png" src="https://github.com/user-attachments/assets/580d6cad-970b-4447-8943-a03f232d76c8" />
+
 
 ---
 
 ## 8. Claim / Delete Baggage
 - **Request:** `DELETE /api/v1/baggage/BAG-AAA11111`
 - **Response:** `204 No Content` *(empty response body)*
-- **Screenshot:** [screenshots/06_claim_baggage.png]
+
+<img width="1000" height="700" alt="06_claim_baggage png" src="https://github.com/user-attachments/assets/9bb44890-eef4-44eb-8f7c-8bcf972dc655" />
+
 
 ---
 
@@ -195,3 +205,10 @@
     "fieldErrors": {}
   }
   ```
+### Adding the screenshot for Baggage_db
+USER TABLE
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/df8dbbe3-5de7-46e0-9420-f441d2397c27" />
+
+BAGGAGE TABLE
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/5aa394a0-a27f-4349-a46b-01a87ac44b9b" />
+
