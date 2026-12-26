@@ -27,7 +27,7 @@
     "email": "nirmalendu.sarma@gmail.com"
   }
   ```
-- **Screenshot:** `[screenshots/01_register_user.png]`
+- **Screenshot:** [screenshots/01_register_user.png]
 
 ---
 
@@ -49,7 +49,7 @@
     "userId": "USR-12345678"
   }
   ```
-- **Screenshot:** `[screenshots/02_checkin_baggage.png]`
+- **Screenshot:** [screenshots/02_checkin_baggage.png]
 
 ---
 
@@ -88,7 +88,7 @@
     "number": 0
   }
   ```
-- **Screenshot:** `[screenshots/03_filter_baggage.png]`
+- **Screenshot:** [screenshots/03_filter_baggage.png]
 
 ---
 
@@ -109,7 +109,7 @@
     "userId": "USR-12345678"
   }
   ```
-- **Screenshot:** `[screenshots/04_update_status.png]`
+- **Screenshot:** [screenshots/04_update_status.png]
 
 ---
 
@@ -141,14 +141,14 @@
     "IN_TRANSIT": 1
   }
   ```
-- **Screenshot:** `[screenshots/05_status_summary.png]`
+- **Screenshot:** [screenshots/05_status_summary.png]
 
 ---
 
 ## 8. Claim / Delete Baggage
 - **Request:** `DELETE /api/v1/baggage/BAG-AAA11111`
 - **Response:** `204 No Content` *(empty response body)*
-- **Screenshot:** `[screenshots/06_claim_baggage.png]`
+- **Screenshot:** [screenshots/06_claim_baggage.png]
 
 ---
 
