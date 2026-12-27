@@ -120,7 +120,7 @@ Base URL: **`http://localhost:8081`** *(Set header `Content-Type: application/js
 ## Documentation
 - **[Technical & Scalability Design](docs/DESIGN.md)** — Architecture, data model, key design trade-offs, and scalability evolution plan.
 - **[AI-Assisted Development Process](docs/AI_USAGE.md)** — How AI tools were used, validated, modified, and evaluated during development.
-- **[Postman API Output](docs/Postman/POSTMAN_OUTPUT.md)** - Screenshot all the endppoints with payload and output.
+- **[Postman API Output](docs/Postman/POSTMAN_OUTPUT.md)** - Screenshot all the endpoints with payload and output.
 
 ## Project Structure
 ```text
